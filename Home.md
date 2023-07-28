@@ -22,7 +22,7 @@ Here is my text.
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to!
 
 Welcome to the Tech-Writing wiki!
 
